@@ -1,0 +1,49 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Runtime Data & SQLite (haobot.db + pi-durable session DBs + locks)
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.owner.sqlite*
+
+# Dependencies & Build Outputs
+node_modules/
+dist/
+build/
+.vite/
+*.tsbuildinfo
+.turbo/
+.cache/
+
+# Logs, Coverage & Temp
+*.log
+npm-debug.log*
+pnpm-debug.log*
+coverage/
+tmp/
+.tmp/
+
+# OS & Local IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+docs
+/AGENTS.md
+/CLAUDE.md
+/CONTEXT.md
+/DESIGN.md
